@@ -4,7 +4,7 @@
 
 A reusable, structured **prompt system** that writes conversion-focused website copy for local businesses. It was applied to a real client, **Flurry's Bake n Brew**, a dessert café in Manipal & Udupi, Karnataka, and turned into a working demo website.
 
-🌐 **Live demo:** `https://<your-github-username>.github.io/FUTURE_PE_01/` *(enabled through GitHub Pages from `/docs`)*
+🌐 **Live demo:** https://preranampkr.github.io/FUTURE_PE_01/
 
 | Desktop | Mobile |
 |---|---|
