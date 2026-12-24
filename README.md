@@ -2,13 +2,15 @@
 
 **Future Interns · Prompt Engineering · Task 1**
 
-A reusable, structured **prompt system** that writes conversion-focused website copy for local businesses. It was applied to a real client, **Flurry's Bake n Brew**, a dessert café in Manipal & Udupi, Karnataka, and turned into a working demo website.
+A reusable, structured **prompt system** that writes conversion-focused website copy for local businesses. It was applied to a real client, **Flurry's Bake n Brew**, a dessert café in Manipal & Udupi, Karnataka, and turned into **"Pixel Patisserie"**: a playful 16-bit cake-shop RPG website with its own mascot, **Flurry**.
 
-🌐 **Live demo:** https://preranampkr.github.io/FUTURE_PE_01/
+🎮 **Live demo:** https://preranampkr.github.io/FUTURE_PE_01/ · 🗂 First version (classic layout): https://preranampkr.github.io/FUTURE_PE_01/classic.html
 
-| Desktop | Mobile |
-|---|---|
-| ![Desktop](screenshots/desktop-hero.png) | ![Mobile](screenshots/mobile-hero.png) |
+![Demo: Flurry's dialogue, the dessert-storm easter egg and the inventory menu](screenshots/demo.gif)
+
+| Title screen | Quests (cakes & orders) | Mobile |
+|---|---|---|
+| ![Desktop](screenshots/desktop-hero.png) | ![Quests](screenshots/desktop-quests.png) | ![Mobile](screenshots/mobile-hero.png) |
 
 ---
 
@@ -41,6 +43,7 @@ Every prompt follows one 6-part structure, **R-C-T-C-F-Q**:
                   → 03 Services ─┼→ 06 QA Review → WEBSITE_COPY_FINAL.md → demo site
                   → 04 CTAs ─────┘
                   05 Tone Adapter (proves reuse for salon / clinic / wedding studio)
+                  07 Brand World → mascot, game section names, microcopy → Pixel Patisserie site
 ```
 
 | # | Prompt | Key technique | Output |
@@ -52,6 +55,7 @@ Every prompt follows one 6-part structure, **R-C-T-C-F-Q**:
 | 04 | [CTAs](prompts/04_cta.md) | CTAs per intent level; honest urgency only; pre-filled WhatsApp | [Output](outputs/04_cta_output.md) |
 | 05 | [Tone Adapter](prompts/05_tone_adapter.md) | Tone defined as explicit rules, not adjectives | [Output](outputs/05_tone_adaptation_output.md) |
 | 06 | [QA Review](prompts/06_qa_review.md) | Separate "editor" role fact-checks against the brief | [Output](outputs/06_qa_review_output.md) |
+| 07 | [Brand World](prompts/07_brand_world.md) | Two-layer copy (clarity + personality); mascot from the brand name; fact-locked game mechanics | [Output](outputs/07_brand_world_output.md) |
 
 ### What the quality checks caught
 - ❌ "Manipal's *Favourite* Dessert Café": an unproven claim → removed
@@ -74,19 +78,40 @@ Every prompt follows one 6-part structure, **R-C-T-C-F-Q**:
 
 📄 **Final copy:** [`WEBSITE_COPY_FINAL.md`](WEBSITE_COPY_FINAL.md) · 🌐 **Demo site:** [`docs/index.html`](docs/index.html)
 
-## 4. Tools used
+## 4. Creative direction: "Pixel Patisserie"
+
+Version 1 was clear and accurate but looked like any café template. For version 2, I built a **moodboard of 4 directions** (Pixel Patisserie, Cozy Café Sim, Kawaii Scrapbook, Dessert Arcade) ([see the moodboard](screenshots/moodboard.png)) and chose **Pixel Patisserie**, a 16-bit RPG cake shop, then wrote **Prompt 07** to add a personality layer without losing clarity.
+
+| Game element | What it really is |
+|---|---|
+| **Flurry**, a whipped-cream-cloud mascot | The brand name made into a character; Flurry runs the dialogue box, using only real facts |
+| **Title screen** + "A CAKE FOR EVERY QUEST" | Hero. The plain line underneath still says what, where and from ₹350 |
+| **Power-ups** | Why choose Flurry's |
+| **Choose your quest** | Services (Birthday, Bento, Wedding = *EPIC*, Party, Gift Tins, Café = *side quest*) |
+| **Inventory** | The full 100+ item menu with real prices, in 13 slots; tags like `SEASONAL`, `PRE-ORDER`, `IN-STORE ONLY` come only from the real menu |
+| **Lore** | Story told as levels (2019 MIT Manipal → Udupi → "You are here") |
+| **Guestbook** | Review slots kept empty until real reviews are collected |
+| **Quest log** | Order form with a live pixel preview → pre-filled WhatsApp message |
+| **World map** | Both outlets with directions |
+| HUD | Live **OPEN/CLOSED** status in IST (10 AM–11 PM) |
+| Easter egg | Click Flurry 5 times for a pixel "dessert storm" (no fake discount promised) |
+
+**Craft details:** all pixel art (mascot, 15 dessert sprites, the shop) is drawn in code from text grids, so there are no image files · readable body font (VT323), with the pixel font used only for labels · optional 8-bit sound (off by default) · respects *reduced motion* · mobile-first, tested at iPhone size.
+
+## 5. Tools used
 
 | Tool | Used for |
 |---|---|
 | **Claude** (Anthropic) | Running the prompt chain: brief, copy, self-checks, QA |
-| HTML / CSS / JS | Demo website (single file, no framework, mobile-first) |
+| HTML / CSS / JS | Demo website (single file, no framework, pixel sprites drawn in code, mobile-first) |
+| Playwright + ffmpeg | Testing on desktop and mobile, screenshots, demo GIF |
 | GitHub + GitHub Pages | Documentation and live hosting |
 
-## 5. Before going live: owner confirmation list
+## 6. Before going live: owner confirmation list
 These facts are deliberately **not invented** by the AI:
 1. Eggless options · 2. Bento serving size · 3. Notice period for custom/wedding cakes · 4. Wedding cake starting price · 5. Bulk order minimum · 6. Delivery options · 7. Google rating and permission to quote reviews
 
-## 6. Reusing this for another client
+## 7. Reusing this for another client
 1. Paste the new business's raw info into **Prompt 01**.
 2. Feed the brief into prompts **02–04**, setting `{{tone}}` (friendly / professional / premium).
 3. Run **06 QA Review** and send the owner the confirmation list.

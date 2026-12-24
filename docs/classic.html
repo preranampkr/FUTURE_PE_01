@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flurry's Bake n Brew | Cakes & Desserts in Manipal, Udupi</title>
+<meta name="description" content="Custom birthday & wedding cakes, bento cakes from ₹350, cheesecakes and brownies in Manipal & Udupi. Open 10 AM–11 PM daily. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF8F1; --paper:#FFFFFF; --cocoa:#3B2418; --cocoa-2:#6B4A3A;
+  --berry:#D94F6A; --berry-dark:#B93A55; --caramel:#E9B872; --blush:#FBE4E3;
+  --line:#EEDFD3; --wa:#1FA855;
+  --radius:18px; --shadow:0 10px 30px rgba(59,36,24,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--cocoa);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--berry);margin-bottom:10px}
+.section-head{max-width:640px;margin-bottom:36px}
+.section-head h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:10px}
+.section-head p{color:var(--cocoa-2)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#178a46}
+.btn-ghost{border-color:var(--cocoa);color:var(--cocoa);background:transparent}
+.btn-small{padding:10px 16px;font-size:.9rem}
+.wa-icon{width:18px;height:18px;fill:currentColor}
+
+/* demo ribbon */
+.demo{background:var(--cocoa);color:#F6E7DA;text-align:center;font-size:.8rem;padding:7px 12px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.3rem;text-decoration:none}
+.logo span{color:var(--berry)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{text-decoration:none;font-weight:500;font-size:.95rem}
+.nav-links a:hover{color:var(--berry)}
+@media(max-width:820px){.nav-links{display:none}nav .btn{display:none}nav .wrap{justify-content:center;height:56px}}
+
+/* hero */
+.hero{padding:64px 0 80px;background:radial-gradient(circle at 85% 20%,var(--blush) 0,transparent 45%),radial-gradient(circle at 10% 90%,#FDEBD3 0,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.6vw,3.9rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--berry)}
+.hero p.sub{font-size:1.12rem;color:var(--cocoa-2);max-width:540px;margin-bottom:28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:500}
+.hero-card{background:var(--paper);border-radius:28px;box-shadow:var(--shadow);padding:28px;position:relative}
+.cake-art{aspect-ratio:1/1;border-radius:20px;background:linear-gradient(160deg,#FCE1E4,#F8CBA6);display:grid;place-items:center;font-size:7rem;margin-bottom:18px}
+.hero-card .price-tag{position:absolute;top:18px;right:18px;background:var(--berry);color:#fff;border-radius:14px;padding:10px 14px;text-align:center;font-weight:600;line-height:1.2;transform:rotate(4deg)}
+.price-tag small{display:block;font-weight:400;font-size:.75rem}
+.hero-card h3{font-size:1.2rem;margin-bottom:4px}
+.hero-card p{color:var(--cocoa-2);font-size:.92rem}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:40px}}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.why .ico{font-size:1.8rem;margin-bottom:10px}
+.why h3{font-size:1.1rem;margin-bottom:6px}
+.why p{font-size:.93rem;color:var(--cocoa-2)}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.why-grid{grid-template-columns:1fr}}
+
+/* services */
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;background:var(--cream)}
+.svc .ico{font-size:2rem}
+.svc h3{font-size:1.3rem;margin:10px 0 2px}
+.svc .tag{font-style:italic;color:var(--berry-dark);font-size:.95rem;margin-bottom:10px}
+.svc p{font-size:.93rem;color:var(--cocoa-2);flex:1}
+.svc .price{font-weight:600;margin:14px 0}
+.svc a.more{font-weight:600;color:var(--berry);text-decoration:none}
+.svc a.more:hover{text-decoration:underline}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr}}
+
+/* menu */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:22px;scrollbar-width:thin}
+.tab{flex:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 16px;font:500 .9rem Inter,sans-serif;cursor:pointer;color:var(--cocoa)}
+.tab[aria-selected="true"]{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;background:var(--paper);border-radius:var(--radius);padding:12px 28px;border:1px solid var(--line)}
+.item{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.item span:last-child{font-weight:600;white-space:nowrap}
+.menu-note{font-size:.85rem;color:var(--cocoa-2);margin-top:12px}
+@media(max-width:700px){.menu-list{grid-template-columns:1fr;padding:6px 18px}}
+
+/* trust */
+.trust{background:var(--cocoa);color:#FBEFE6}
+.trust .eyebrow{color:var(--caramel)}
+.trust .section-head p{color:#E5D3C6}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:22px}
+.tp{border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:24px}
+.tp strong{display:block;font-family:Fraunces,serif;font-size:1.25rem;margin-bottom:6px;color:#fff}
+.tp p{font-size:.93rem;color:#E5D3C6}
+.review{border:1.5px dashed rgba(233,184,114,.6);border-radius:var(--radius);padding:22px;color:#E5D3C6;font-size:.9rem}
+.review b{color:var(--caramel);display:block;margin-bottom:4px}
+@media(max-width:800px){.trust-grid{grid-template-columns:1fr}}
+
+/* order */
+.order .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.order h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px}
+.order .lead{color:var(--cocoa-2);margin-bottom:18px}
+.note{background:var(--blush);border-radius:14px;padding:14px 16px;font-size:.92rem}
+form{background:var(--paper);border-radius:22px;box-shadow:var(--shadow);padding:28px;display:grid;gap:14px}
+label{font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--cocoa-2);display:grid;gap:6px}
+input,select,textarea{font:400 1rem Inter,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--cream);color:var(--cocoa);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--berry);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{justify-content:center;width:100%}
+@media(max-width:820px){.order .wrap{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+
+/* visit */
+.visit{background:var(--paper)}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.loc{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--cream)}
+.loc h3{font-size:1.4rem;margin-bottom:4px}
+.loc .hook{color:var(--berry-dark);font-weight:500;margin-bottom:10px}
+.loc address{font-style:normal;color:var(--cocoa-2);margin-bottom:16px}
+.contact-line{margin-top:24px;text-align:center;color:var(--cocoa-2)}
+.contact-line a{font-weight:600;text-decoration:none;color:var(--cocoa)}
+@media(max-width:700px){.loc-grid{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--cocoa);color:#E5D3C6;padding:44px 0 90px;text-align:center}
+footer h3{color:#fff;font-size:1.5rem;margin-bottom:16px}
+footer small{display:block;margin-top:24px;font-size:.8rem;opacity:.75}
+
+/* floating whatsapp (mobile) */
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media(min-width:821px){.fab{display:none}}
+</style>
+</head>
+<body>
+
+<div class="demo">✨ Website concept prepared for Flurry's Bake n Brew. This is a demo, not the official site.</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Flurry's <span>Bake n Brew</span></a>
+    <ul class="nav-links">
+      <li><a href="#cakes">Cakes & Orders</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+    <a class="btn btn-wa btn-small js-wa" href="#order">Order on WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Dessert café · Manipal & Udupi</span>
+      <h1>Celebration Cakes & Desserts, <em>Baked Fresh</em> in Manipal & Udupi</h1>
+      <p class="sub">Custom birthday and wedding cakes, bento cakes from ₹350 and 100+ desserts. Order on WhatsApp or drop in, open till 11 PM every day.</p>
+      <div class="ctas">
+        <a class="btn btn-wa js-wa" href="#order"><svg class="wa-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>Order on WhatsApp</a>
+        <a class="btn btn-ghost" href="#menu">See the Menu</a>
+      </div>
+      <div class="chips">
+        <span class="chip">🎂 Bento cakes from ₹350</span>
+        <span class="chip">🕙 Open 10 AM – 11 PM daily</span>
+        <span class="chip">📍 Since 2019 at MIT Manipal</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="price-tag">₹350<small>bento cakes</small></div>
+      <div class="cake-art" role="img" aria-label="Photo placeholder: signature cake">🎂</div>
+      <h3>A small cake for a big moment</h3>
+      <p>10 flavours, from Chocolate Truffle to Biscoff Cheesecake. Perfect for surprises.</p>
+    </div>
+  </div>
+</header>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Why Flurry's</span>
+      <h2>Fresh bakes, fair prices, easy ordering</h2>
+      <p>Flurry's Bake n Brew is a dessert café with two outlets: one at MIT Manipal's Student Plaza and one in Kunjibettu, Udupi. We bake cakes, cheesecakes, brownies and pastries fresh every day. We also design custom cakes for birthdays, weddings and parties.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why"><div class="ico">🎂</div><h3>Cakes from ₹350</h3><p>Bento cakes for small celebrations, plus 600 g and 1 kg cakes in 10 flavours.</p></div>
+      <div class="why"><div class="ico">🧁</div><h3>Made fresh, every day</h3><p>Handcrafted in-house daily, not reheated or mass-produced.</p></div>
+      <div class="why"><div class="ico">🌙</div><h3>Open 10 AM – 11 PM</h3><p>Late plans and late-night cravings are covered, every day of the week.</p></div>
+      <div class="why"><div class="ico">💬</div><h3>Order in one message</h3><p>Send your date, cake type and notes on WhatsApp. No apps, no sign-ups.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="cakes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Cakes & Orders</span>
+      <h2>There's a Flurry's bake for every occasion</h2>
+      <p>Whatever you're celebrating, or just craving: pick your occasion, check the price, and message us your date.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="ico">🎉</div><h3>Birthday Cakes</h3><div class="tag">The cake they'll remember, in the flavour they love.</div>
+        <p>10 flavours, from Chocolate Truffle and Red Velvet to Biscoff Cheesecake, in 600 g or 1 kg. Custom designs on request. Perfect for birthdays at home, hostel surprises and office celebrations.</p>
+        <div class="price">From ₹650 (600 g) · ₹1,200 (1 kg)</div><a class="more js-occasion" data-occasion="Birthday Cake" href="#order">Order a Birthday Cake →</a></article>
+      <article class="svc"><div class="ico">🍱</div><h3>Bento Cakes</h3><div class="tag">A small cake for a big moment.</div>
+        <p>A mini cake in any of our 10 flavours, for friend surprises, anniversaries and "just because" days.</p>
+        <div class="price">From ₹350</div><a class="more js-occasion" data-occasion="Custom Bento Cake" href="#order">Get a Bento Cake →</a></article>
+      <article class="svc"><div class="ico">💍</div><h3>Wedding & Engagement Cakes</h3><div class="tag">A centrepiece designed around your day.</div>
+        <p>Custom size, flavours and design, planned with you on WhatsApp. We've designed celebration cakes in Manipal & Udupi since 2019.</p>
+        <div class="price">Custom quote</div><a class="more js-occasion" data-occasion="Wedding Cake" href="#order">Plan Your Wedding Cake →</a></article>
+      <article class="svc"><div class="ico">🥳</div><h3>Party & Bulk Orders</h3><div class="tag">Feed the whole party without the stress.</div>
+        <p>Dessert cups, cupcakes (from ₹40), cake pops (from ₹35), brownies and cheesecakes in bulk, for college fests, club events, house parties and office get-togethers.</p>
+        <div class="price">Quote by headcount</div><a class="more js-occasion" data-occasion="Party / Bulk Dessert Order" href="#order">Get a Bulk Quote →</a></article>
+      <article class="svc"><div class="ico">🎁</div><h3>Dessert Gift Tins</h3><div class="tag">A gift that gets opened immediately.</div>
+        <p>Cookie-dough tins in Original, Chocolate, Red Velvet and Mix Chocolate (pre-order). Handmade and ready to gift.</p>
+        <div class="price">₹550 – ₹600</div><a class="more js-occasion" data-occasion="Gift Tin" href="#order">Order a Gift Tin →</a></article>
+      <article class="svc"><div class="ico">☕</div><h3>The Café</h3><div class="tag">Your 10 AM – 11 PM sweet spot.</div>
+        <p>100+ items on the menu: cheesecakes, pastries, sizzling brownies, mini pancakes, thickshakes, mocktails, coffee, sandwiches and fries.</p>
+        <div class="price">Tea & coffee from ₹25 · desserts mostly ₹110 – ₹165</div><a class="more" href="#menu">See Full Menu →</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The Menu</span>
+      <h2>Prices up front. No surprises.</h2>
+      <p>Not sure what to pick? Tell us the occasion on WhatsApp and we'll suggest something.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="menu-list" id="menuList" role="tabpanel"></div>
+    <p class="menu-note" id="menuNote"></p>
+  </div>
+</section>
+
+<section class="trust" id="story">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Our Story</span>
+      <h2>Born at MIT Manipal in 2019. Baking your celebrations since.</h2>
+      <p>Flurry's started as a small student venture inside MIT Manipal, built on one belief: every little occasion deserves something sweet. Today we're a dessert café in Manipal and Udupi, still experimenting with new bakes and still obsessed with our brownies and chocolava cakes. Big milestone or small craving, we'd love to be part of it. ❤️</p>
+    </div>
+    <div class="trust-grid">
+      <div class="tp"><strong>Started at MIT Manipal</strong><p>A student venture that grew into two dessert cafés.</p></div>
+      <div class="tp"><strong>Two outlets, open every day</strong><p>Manipal and Udupi, 10 AM – 11 PM.</p></div>
+      <div class="tp"><strong>Prices up front</strong><p>Every cake and dessert is listed with its price. No surprises.</p></div>
+    </div>
+    <div class="trust-grid">
+      <div class="review"><b>★ Customer review</b>Space for a real review from a student about a birthday surprise cake.</div>
+      <div class="review"><b>★ Customer review</b>Space for a real review from an Udupi family about a celebration cake.</div>
+      <div class="review"><b>★ Customer review</b>Space for a real review from a café regular about a signature dessert.</div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Order</span>
+      <h2>Got a celebration coming up?</h2>
+      <p class="lead">Send us your date, cake type and idea on WhatsApp. We'll reply with options and prices.</p>
+      <p class="note">🎂 <b>Planning a custom or wedding cake?</b> Book early so we can design it properly.</p>
+    </div>
+    <form id="orderForm">
+      <div class="row">
+        <label>Your name<input id="f-name" required placeholder="e.g. Ananya"></label>
+        <label>Date needed<input id="f-date" type="date" required></label>
+      </div>
+      <div class="row">
+        <label>Occasion
+          <select id="f-occasion">
+            <option>Birthday Cake</option><option>Custom Bento Cake</option><option>Wedding Cake</option>
+            <option>Party / Bulk Dessert Order</option><option>Dessert Cups</option><option>Gift Tin</option><option>Other</option>
+          </select></label>
+        <label>Pickup outlet
+          <select id="f-outlet"><option>Manipal (MIT Student Plaza)</option><option>Udupi (Kunjibettu)</option></select></label>
+      </div>
+      <label>Cake / flavour & notes<textarea id="f-notes" rows="3" placeholder="e.g. 1 kg Red Velvet, 'Happy 21st Riya' on top"></textarea></label>
+      <button class="btn btn-wa" type="submit">Send Order on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Two cafés, open 10 AM – 11 PM every day</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc">
+        <h3>Manipal</h3>
+        <p class="hook">At MIT? We're right in Student Plaza. Drop in between classes.</p>
+        <address>Shop No 4, Student Plaza, Manipal Institute of Technology, Manipal, Karnataka 576102</address>
+        <a class="btn btn-ghost btn-small" target="_blank" rel="noopener" href="https://maps.app.goo.gl/YXvXfGFAtvx8Bc9t9">Directions to Manipal Outlet</a>
+      </div>
+      <div class="loc">
+        <h3>Udupi</h3>
+        <p class="hook">Near MGM Ground, Kunjibettu, with cakes, shakes and plenty of desserts.</p>
+        <address>Shop No 4, Himalaya Prestige Building, near MGM Ground, Kunjibettu, Udupi, Karnataka 576102</address>
+        <a class="btn btn-ghost btn-small" target="_blank" rel="noopener" href="https://maps.app.goo.gl/oRRVYVdGPZRxpe3v9">Directions to Udupi Outlet</a>
+      </div>
+    </div>
+    <p class="contact-line">Call <a href="tel:+918310241351">+91 83102 41351</a> · <a href="tel:+919148273199">+91 91482 73199</a> · Instagram <a target="_blank" rel="noopener" href="https://www.instagram.com/flurrys.bnb">@flurrys.bnb</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h3>Something sweet is always baking at Flurry's.</h3>
+    <a class="btn btn-wa js-wa" href="#order">Order on WhatsApp</a>
+    <small>Website concept & copy built with a structured AI prompt system (Future Interns · Prompt Engineering Task 1). Menu and contact details from flurrysbnb.in.</small>
+  </div>
+</footer>
+
+<a class="btn btn-wa fab js-wa" href="#order" aria-label="Order on WhatsApp">💬 Order</a>
+
+<script>
+const WA = "918310241351";
+const MENU = {
+  "Full Cakes": {note:"Bento · 600 g · 1 kg", items:[["Chocolate Truffle","₹350 · ₹650 · ₹1,200"],["Choco-chip Truffle","₹350 · ₹650 · ₹1,200"],["Oreo Truffle","₹350 · ₹650 · ₹1,200"],["Kitkat Truffle","₹350 · ₹650 · ₹1,200"],["Swiss Chocolate","₹350 · ₹650 · ₹1,200"],["Red Velvet","₹350 · ₹650 · ₹1,200"],["Chocolate Fudge","₹350 · ₹700 · ₹1,300"],["Blueberry Cheesecake","₹400 · ₹750 · ₹1,400"],["Oreo Cheesecake","₹400 · ₹750 · ₹1,400"],["Biscoff Cheesecake","₹450 · ₹800 · ₹1,400"]]},
+  "Our Specials": {items:[["Sizzling Brownie","₹150"],["Chocoloverload Brownie","₹150"],["Tres-Leches","₹150"],["Brownie Ice-cream","₹120"],["Chocolava Ice-cream","₹120"],["Red Velvet Mousse","₹125"],["Panacotta","₹110"]]},
+  "Cheesecakes": {items:[["Plain Cheesecake","₹140"],["Chocolate Cheesecake","₹150"],["Red Velvet Cheesecake","₹150"],["Blueberry Cheesecake","₹150"],["Strawberry Cheesecake","₹150"],["Oreo Cheesecake","₹150"],["Mango Cheesecake (Seasonal)","₹150"],["Lotus Biscoff Cheesecake","₹150"],["Nutella Cheesecake","₹160"],["Tiramisu","₹160"],["New-York Baked Cheesecake","₹165"]]},
+  "Pastries": {items:[["Vanilla Truffle","₹125"],["Choco-chip Truffle","₹125"],["Oreo Truffle","₹125"],["Kitkat Truffle","₹125"],["Swiss Chocolate","₹125"],["Red Velvet","₹125"],["Chocolate Mousse","₹140"],["Chocolate Fudge","₹140"],["Death by Chocolate","₹140"],["Chocolate Charlotte","₹150"],["Red Velvet Charlotte","₹150"]]},
+  "Cookie Dough": {items:[["Original Choco-chip","₹150"],["Chocolate Choco-chip","₹160"],["Red Velvet Choco-chip","₹160"],["Original Tin","₹550"],["Mix Chocolate Tin (pre-order)","₹580"],["Chocolate Tin","₹600"],["Red Velvet Tin","₹600"]]},
+  "Quick Bites": {items:[["Cake Pops","₹35"],["Red Velvet Pops","₹40"],["Vanilla Cupcake","₹40"],["Chocolate Cupcake","₹50"],["Red Velvet Cupcake","₹50"],["Chocolatey Cupcake","₹65"],["Chocolate Brownie","₹65"],["Chocolate Muffin","₹65"]]},
+  "Mini Pancakes": {items:[["Milk Chocolate","₹120"],["Dark Chocolate","₹120"],["Oreo","₹120"],["Red Velvet","₹130"],["Nutella","₹130"],["Biscoff","₹130"]]},
+  "Shakes": {note:"Drinks are in-store only", items:[["Cold Coffee Thickshake","₹130"],["Oreo / Kitkat / Snicker Thickshake","₹130"],["Strawberry / Chocolate Thickshake","₹130"],["Nutella / Red Velvet Thickshake","₹150"],["Brownie / Lotus Biscoff Thickshake","₹160"],["Vanilla / Strawberry / Butterscotch / Mango / Rose Milkshake","₹90"],["Badam / Chocolate Milkshake","₹100"]]},
+  "Mocktails & Hot Drinks": {note:"Drinks are in-store only", items:[["Orange / Blue Curacao / Mango Mint Mocktail","₹80"],["Green Apple / Strawberry / Pineapple Mocktail","₹80"],["Blueberry / Lime Mint Mocktail","₹90"],["Lemon / Green Apple Iced Tea","₹90"],["Tea / Coffee / Black Coffee","₹25"],["Latte / Mocha / Cappuccino / Hot Chocolate","₹70"]]},
+  "Sandwiches & Fries": {items:[["Plain Cheese Sandwich","₹70"],["Veggie Sandwich","₹90"],["Veg Club / Chicken Sandwich","₹140"],["Chicken Club Sandwich","₹170"],["Salted Fries","₹110"],["Peri-Peri Fries","₹120"],["Cheesy Fries","₹150"],["Cheesy Peri-Peri Fries","₹160"],["Chicken Loaded Fries","₹200"]]}
+};
+const tabs = document.getElementById('tabs'), list = document.getElementById('menuList'), note = document.getElementById('menuNote');
+function show(cat){
+  [...tabs.children].forEach(b=>b.setAttribute('aria-selected', b.textContent===cat));
+  list.innerHTML = MENU[cat].items.map(([n,p])=>`<div class="item"><span>${n}</span><span>${p}</span></div>`).join('');
+  note.textContent = MENU[cat].note || '';
+}
+Object.keys(MENU).forEach(cat=>{
+  const b=document.createElement('button'); b.className='tab'; b.role='tab'; b.textContent=cat; b.onclick=()=>show(cat); tabs.appendChild(b);
+});
+show("Full Cakes");
+
+// service links pre-select the occasion
+document.querySelectorAll('.js-occasion').forEach(a=>a.addEventListener('click',()=>{document.getElementById('f-occasion').value=a.dataset.occasion;}));
+
+// min date = today
+document.getElementById('f-date').min = new Date().toISOString().split('T')[0];
+
+// form -> pre-filled WhatsApp message
+document.getElementById('orderForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const msg = `Hi Flurry's! I'd like to place an order.\nName: ${v('f-name')}\nOccasion: ${v('f-occasion')}\nDate needed: ${v('f-date')}\nPickup outlet: ${v('f-outlet')}\nCake / notes: ${v('f-notes') || '-'}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank');
+});
+</script>
+</body>
+</html>
